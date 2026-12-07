@@ -28,6 +28,9 @@
 
 #### 2026
 
+💻 [04/12/2026 - .NET Milano - C#15: siamo diventati funzionali?](https://github.com/Ace68/UnionType)  
+💻 [26/11/2026 - WPC - DDD nell’era degli LLM: dal prompt al modello di dominio](https://github.com/BrewUp/DWX26)  
+💻 [24/11/2026 - DDC Colonia - Beyond Code Generation: Steering AI Agents with Domain-Driven Design and Spec-Driven Development](https://github.com/BrewUp/DWX26)  
 💻 [15/10/2026 - KanDDDinsky - DDD Refactoring: from monolith to events a pratical guide](https://github.com/BrewUp/KanDDDinsky-2026)  
 💻 [26/09/2026 - 1nn0vAI - Dall'MCP ai Sistemi Multi-Agente: progettare organizzazioni digitali con l'AI](https://github.com/BrewUp/BrewUpErp)  
 💻 [26/09/2026 - 1nn0vAI - Spec-Driven Development: Redefining the Software Architect in the AI Era](https://github.com/BrewUp/DWX26)  
@@ -124,6 +127,22 @@ Whether you’re a developer, architect, or tech lead, this book gives you pract
 👉 [Get your copy on Amazon](https://www.amazon.it/Domain-Driven-Refactoring-hands-transforming-microservices/dp/1835889107)
 
 ![Book](DDR-Book.jpg)
+
+---
+
+### 📺 Buy this book
+
+Non Fidarti dell'Architetto - Soprattutto quando sei tu  
+(Don't Trust the Architect - Especially when it's you)  
+
+ What if the hardest problem in software architecture were not designing systems, but understanding the reality we are trying to model?
+
+A journey through philosophy and software architecture, in search of questions rather than answers.
+
+👉 [Get your italian copy on Leanpub](https://leanpub.com/nonfidartidellarchitettosoprattutto)  
+👉 [Get your english copy on Leanpub](https://leanpub.com/donttrustthearchitect-especiallywhenitsyou)
+
+![Book](Non-Fidarti-DellArchitetto.png)
 ---
 
 ### 📺 Download this book
