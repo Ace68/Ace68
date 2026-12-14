@@ -28,6 +28,7 @@
 
 #### 2026
 
+💻 [11/12/2026 - XmasDev - Santa Cloud: storia di come SaaS salvò il Natale](https://github.com/pirloverflow/xmasdev2026)  
 💻 [04/12/2026 - .NET Milano - C#15: siamo diventati funzionali?](https://github.com/Ace68/UnionType)  
 💻 [26/11/2026 - WPC - DDD nell’era degli LLM: dal prompt al modello di dominio](https://github.com/BrewUp/DWX26)  
 💻 [24/11/2026 - DDC Colonia - Beyond Code Generation: Steering AI Agents with Domain-Driven Design and Spec-Driven Development](https://github.com/BrewUp/DWX26)  
